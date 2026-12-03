@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revolet Logistics — USA-Based Logistics, Delivering Globally</title>
+<meta name="description" content="Revolet Logistics is a USA-based logistics company headquartered in Dallas, Texas, delivering globally to 120+ countries.">
+<link rel="stylesheet" href="/style.css"><link rel="icon" href="/assets/logo.png"></head>
+<body>
+<div class="topbar"><span>📍 1420 Commerce Street, Dallas, TX 75202</span><span>📞 +1 (229) 508-7952 (WhatsApp)</span><a href="mailto:support@revoletlogistics.sbs">✉️ support@revoletlogistics.sbs</a><span>🌍 Delivering globally to 120+ countries</span></div>
+<header><div class="nav">
+<a class="brand" href="#/"><img src="/assets/logo.png" alt="Revolet Logistics logo"><span><b>REVOLET</b><small>LOGISTICS</small></span></a>
+<nav id="nav">
+<a href="#/" data-page="home">Home</a><a href="#/calculator" data-page="calculator">Calculator</a><a href="#/track" data-page="track">Track</a><a href="#/services" data-page="services">Services</a><a href="#/pricing" data-page="pricing">Pricing</a><a href="#/shop" data-page="shop">Shop</a><a href="#/booking" data-page="booking">Book</a><a href="#/about" data-page="about">About</a><a href="#/help" data-page="help">Help</a><a href="#/dashboard" data-page="dashboard">Dashboard</a><span id="authLinks"></span>
+</nav></div></header>
+<main id="app">
+<!-- HOME -->
+<section class="page" id="page-home">
+<div class="hero"><video src="/assets/hero.mp4" autoplay muted loop playsinline poster="/assets/logo.png"></video>
+<div class="hero-text"><span class="badge">Revolet at work — Dallas, Texas</span>
+<h1>USA-Based Logistics. Delivering Globally.</h1>
+<p>From Dallas to 120+ countries — local, national, international, express and freight, with real tracking on every shipment.</p>
+<p><a class="btn" href="#/calculator">Calculate delivery cost</a> <a class="btn secondary" href="#/track">Track a shipment</a></p></div></div>
+<div class="grid">
+<div class="card"><h3>🚚 Fast delivery</h3><p>Same-day, express, overnight and standard — across all 50 US states and to 120+ countries.</p></div>
+<div class="card"><h3>📦 Real tracking</h3><p>Every booking gets a tracking number and a live timeline, updated as your parcel moves.</p></div>
+<div class="card"><h3>🛡️ $60 insurance included</h3><p>Every shipment includes $60 standard insurance coverage. Enhanced cover is available at booking.</p></div>
+<div class="card"><h3>💬 Real support</h3><p>WhatsApp, live chat and email — <a href="mailto:support@revoletlogistics.sbs">support@revoletlogistics.sbs</a>.</p></div>
+</div>
+<div class="card"><h2>The people behind your delivery</h2><p>Our drivers, warehouse crew and support team handle your parcel from pickup to doorstep.</p>
+<div class="grid">
+<div style="text-align:center"><div class="avatar">DR</div><p><b>Delivery Driver</b><br><span class="muted">Doorstep delivery, Dallas</span></p></div>
+<div style="text-align:center"><div class="avatar">WH</div><p><b>Warehouse Crew</b><br><span class="muted">Sorting, packing and loading</span></p></div>
+<div style="text-align:center"><div class="avatar">CS</div><p><b>Support Specialist</b><br><span class="muted">WhatsApp, live chat and email</span></p></div>
+</div></div>
+<div class="dark"><h2>Meet the founders</h2><p>Revolet Logistics was founded in Dallas, Texas, to make US-to-world shipping simple, honest and trackable.</p>
+<div class="grid">
+<div style="text-align:center"><div class="avatar">CEO</div><p><b>Founder &amp; Chief Executive</b><br><span class="muted">Strategy and growth</span></p></div>
+<div style="text-align:center"><div class="avatar">OPS</div><p><b>Co-Founder, Operations</b><br><span class="muted">Warehousing and transport</span></p></div>
+<div style="text-align:center"><div class="avatar">CX</div><p><b>Co-Founder, Customer Experience</b><br><span class="muted">Support and delivery care</span></p></div>
+</div><p class="muted">Shown by role only — founder photos and names are added here when the owners supply them.</p></div>
+</section>
+
+<!-- CALCULATOR -->
+<section class="page" id="page-calculator"><h1>Delivery Cost Calculator</h1>
+<p>Every fee line is $60 or above. The cheapest possible quote is <b>$427.50</b> in total.</p>
+<div class="card"><form id="calcForm">
+<div class="grid"><div><label>Pickup city</label><input name="fromCity" value="Dallas" required></div>
+<div><label>Pickup country</label><input name="fromCountry" value="United States" required></div>
+<div><label>Delivery city</label><input name="toCity" value="Chicago" required></div>
+<div><label>Delivery country</label><input name="toCountry" value="United States" required></div>
+<div><label>Weight (lb)</label><input type="number" step="0.1" min="0.1" name="weightLb" value="5" required></div>
+<div><label>Package type</label><select name="packageType"><option value="envelope">Envelope</option><option value="box" selected>Box</option><option value="tube">Tube</option><option value="fragile">Fragile</option><option value="crate">Crate</option><option value="pallet">Pallet</option></select></div>
+<div><label>Length (in)</label><input type="number" name="lengthIn" value="12"></div>
+<div><label>Width (in)</label><input type="number" name="widthIn" value="8"></div>
+<div><label>Height (in)</label><input type="number" name="heightIn" value="6"></div>
+<div><label>Delivery speed</label><select name="speed"><option value="standard" selected>Standard</option><option value="express">Express</option><option value="overnight">Overnight</option><option value="same-day">Same-day</option></select></div>
+<div><label>Insurance</label><select name="insurance"><option value="standard" selected>Standard ($60 included)</option><option value="enhanced">Enhanced ($90)</option></select></div>
+<div><label>Currency</label><select name="currency"><option>USD</option><option>CAD</option><option>EUR</option><option>GBP</option></select></div></div>
+<p><button class="btn" type="submit">Calculate total</button></p></form>
+<div id="calcResult"></div></div></section>
+
+<!-- TRACK -->
+<section class="page" id="page-track"><h1>Track a Shipment</h1>
+<div class="card"><form id="trackForm"><label>Tracking number (e.g. RVL123456789)</label><input name="tracking" placeholder="RVL..." required><p><button class="btn" type="submit">Track</button></p></form><div id="trackResult"></div></div></section>
+
+<!-- SERVICES -->
+<section class="page" id="page-services"><h1>Our Services</h1><div class="grid">
+<div class="card"><h3>Local delivery</h3><p>Same-day and next-day delivery across Dallas and Texas.</p></div>
+<div class="card"><h3>National delivery</h3><p>All 50 US states, standard, express and overnight.</p></div>
+<div class="card"><h3>International delivery</h3><p>From the USA to 120+ countries, with customs help.</p></div>
+<div class="card"><h3>Express / Same-day</h3><p>Urgent parcels, picked up and delivered the same day.</p></div>
+<div class="card"><h3>Freight</h3><p>Pallets and large loads by road, air and sea.</p></div>
+<div class="card"><h3>Warehousing</h3><p>Secure storage in Dallas, with pick, pack and dispatch.</p></div>
+<div class="card"><h3>Packaging</h3><p>Boxes, mailers, bubble wrap and protective packing — see the <a href="#/shop">Packaging Shop</a>.</p></div>
+<div class="card"><h3>Pickup &amp; drop-off</h3><p>We collect from your door, or you drop off at our Dallas hub.</p></div>
+</div></section>
+
+<!-- PRICING -->
+<section class="page" id="page-pricing"><h1>Pricing</h1>
+<p>All prices in USD. Every fee in a quote is $60 or above; the cheapest quote is $427.50.</p>
+<div class="card"><table><tr><th>Service</th><th>From</th></tr>
+<tr><td>Local delivery</td><td>$427.50</td></tr><tr><td>National delivery</td><td>$455.00</td></tr>
+<tr><td>International delivery</td><td>$505.00</td></tr><tr><td>Express</td><td>$452.50</td></tr>
+<tr><td>Overnight</td><td>$477.50</td></tr><tr><td>Same-day</td><td>$507.50</td></tr><tr><td>Freight (per pallet)</td><td>$517.50</td></tr></table>
+<p class="muted">Exact price depends on weight, size, distance and speed — use the <a href="#/calculator">calculator</a> for your shipment.</p></div>
+<div class="card"><h2>Business plans</h2><p><b>Starter</b> — pay per shipment. <b>Growth</b> — regular shippers, priority support. <b>Enterprise</b> — warehousing, freight and a dedicated account contact. Email <a href="mailto:support@revoletlogistics.sbs">support@revoletlogistics.sbs</a> for a business quote.</p></div></section>
+
+<!-- SHOP -->
+<section class="page" id="page-shop"><h1>Packaging Shop</h1><p>All items $51.99–$119.99. Checkout records your order on your account — no card is charged, as no payment processor is connected yet.</p>
+<div class="grid" id="shopGrid"></div>
+<div class="card"><h2>Your cart</h2><div id="cartView"><p class="muted">Your cart is empty.</p></div><p><button class="btn" id="checkoutBtn">Checkout (record order)</button></p><div id="orderResult"></div></div></section>
+
+<!-- BOOKING -->
+<section class="page" id="page-booking"><h1>Book a Shipment — 5 Steps</h1>
+<div class="steps" id="bookSteps"><span class="step on">1 Sender</span><span class="step">2 Receiver</span><span class="step">3 Package</span><span class="step">4 Speed &amp; insurance</span><span class="step">5 Review &amp; confirm</span></div>
+<div class="card"><form id="bookForm">
+<div class="book-step" data-step="1"><label>Sender name</label><input name="senderName" required><label>Pickup city</label><input name="fromCity" value="Dallas" required><label>Pickup country</label><input name="fromCountry" value="United States" required></div>
+<div class="book-step" data-step="2" hidden><label>Receiver name</label><input name="receiverName" required><label>Delivery city</label><input name="toCity" value="Chicago" required><label>Delivery country</label><input name="toCountry" value="United States" required></div>
+<div class="book-step" data-step="3" hidden><label>Weight (lb)</label><input type="number" step="0.1" name="weightLb" value="5" required><label>Package type</label><select name="packageType"><option value="envelope">Envelope</option><option value="box" selected>Box</option><option value="tube">Tube</option><option value="fragile">Fragile</option><option value="crate">Crate</option><option value="pallet">Pallet</option></select><label>Size (inches) L × W × H</label><div class="grid"><input type="number" name="lengthIn" value="12"><input type="number" name="widthIn" value="8"><input type="number" name="heightIn" value="6"></div></div>
+<div class="book-step" data-step="4" hidden><label>Delivery speed</label><select name="speed"><option value="standard" selected>Standard</option><option value="express">Express</option><option value="overnight">Overnight</option><option value="same-day">Same-day</option></select><label>Insurance</label><select name="insurance"><option value="standard" selected>Standard ($60 included)</option><option value="enhanced">Enhanced ($90)</option></select><label>Currency</label><select name="currency"><option>USD</option><option>CAD</option><option>EUR</option><option>GBP</option></select></div>
+<div class="book-step" data-step="5" hidden><div id="bookReview"></div><p class="notice">Confirming creates your booking, generates a real tracking number, and saves it to your account.</p></div>
+<p><button type="button" class="btn secondary" id="bookBack" hidden>Back</button> <button type="button" class="btn" id="bookNext">Next</button> <button type="submit" class="btn" id="bookConfirm" hidden>Confirm booking</button></p>
+</form><div id="bookResult"></div></div></section>
+
+<!-- DASHBOARD -->
+<section class="page" id="page-dashboard"><h1>My Dashboard</h1><div id="dashView"></div></section>
+
+<!-- ADMIN -->
+<section class="page" id="page-admin"><h1>Admin Dashboard</h1><div id="adminView"></div></section>
+
+<!-- ABOUT / COVERAGE / HELP / CONTACT / TERMS -->
+<section class="page" id="page-about"><h1>About Revolet Logistics</h1>
+<p>Revolet Logistics is a USA-based logistics company headquartered at 1420 Commerce Street, Dallas, TX 75202. We deliver across all 50 US states and globally to 120+ countries.</p>
+<p>We started in Dallas to make shipping simple: one calculator, one tracking number, one team you can actually reach — on WhatsApp, live chat or email.</p>
+<h2>Meet the founders</h2><p>Shown by role only — no invented names. Founder &amp; Chief Executive; Co-Founder, Operations; Co-Founder, Customer Experience.</p>
+<p><a class="btn" href="#/contact">Contact us</a></p></section>
+
+<section class="page" id="page-coverage"><h1>Coverage</h1><p>All 50 US states, with hubs in Dallas, Chicago, Atlanta, Los Angeles, New York, Miami, Houston and Seattle. International delivery from the USA to 120+ countries across North America, South America, Europe, Africa, Asia and Oceania.</p></section>
+
+<section class="page" id="page-help"><h1>Help Center</h1>
+<div class="card"><h3>How do I track my shipment?</h3><p>Go to <a href="#/track">Track</a> and enter your tracking number (it starts with RVL).</p>
+<h3>How do I contact support?</h3><p>WhatsApp +1 (229) 508-7952, live chat on this site, or email <a href="mailto:support@revoletlogistics.sbs">support@revoletlogistics.sbs</a>.</p>
+<h3>What is the cheapest delivery?</h3><p>The cheapest quote is $427.50 in total, with every fee line at $60 or above. Use the <a href="#/calculator">calculator</a> for your exact price.</p>
+<h3>Do you charge my card at checkout?</h3><p>No — checkout records the order and payment on your account. No card is charged, as no payment processor is connected yet.</p></div>
+<p><a href="#/contact">Contact us</a> · <a href="#/faq">FAQ</a> · <a href="#/coverage">Coverage</a></p></section>
+
+<section class="page" id="page-faq"><h1>FAQ</h1><div class="card">
+<p><b>Where are you based?</b> Dallas, Texas, USA — 1420 Commerce Street, Dallas, TX 75202.</p>
+<p><b>Where do you deliver?</b> All 50 US states and 120+ countries worldwide.</p>
+<p><b>How fast is delivery?</b> Same-day, overnight, express and standard options at booking.</p>
+<p><b>Is my parcel insured?</b> Yes — $60 standard insurance is included on every shipment.</p></div></section>
+
+<section class="page" id="page-contact"><h1>Contact Us</h1><div class="card">
+<p><b>Address:</b> 1420 Commerce Street, Dallas, TX 75202, USA</p>
+<p><b>Email:</b> <a href="mailto:support@revoletlogistics.sbs">support@revoletlogistics.sbs</a></p>
+<p><b>WhatsApp:</b> <a href="https://wa.me/12295087952">+1 (229) 508-7952</a></p>
+<p><b>Live chat:</b> use the chat button at the bottom-left of every page.</p>
+<form id="contactForm"><label>Your name</label><input required><label>Your email</label><input type="email" required><label>Message</label><textarea rows="4" required></textarea><p><button class="btn" type="submit">Send message</button></p><p id="contactDone" class="muted"></p></form></div></section>
+
+<section class="page" id="page-terms"><h1>Terms &amp; Privacy</h1><div class="card">
+<h3>Terms</h3><p>Quotes are calculated from weight, size, distance and speed; every fee line is $60 or above and sales tax is 8.25% (minimum $60). Bookings are confirmed when a tracking number is issued. Contact <a href="mailto:support@revoletlogistics.sbs">support@revoletlogistics.sbs</a> for help with a booking.</p>
+<h3>Privacy</h3><p>We use your name, email and addresses only to run your account, bookings and orders. We do not sell your data. Payment details are not collected — checkout records the order on your account and no card is charged.</p></div></section>
+
+<!-- AUTH -->
+<section class="page" id="page-login"><h1>Log In</h1><div class="card"><form id="loginForm"><label>Email</label><input type="email" name="email" required><label>Password</label><input type="password" name="password" required><p><button class="btn" type="submit">Log in</button></p><p class="error" id="loginErr"></p><p>New here? <a href="#/signup">Create an account</a></p></form></div></section>
+<section class="page" id="page-signup"><h1>Sign Up</h1><div class="card"><form id="signupForm"><label>Your name</label><input name="name" required><label>Email</label><input type="email" name="email" required><label>Password (at least 6 characters)</label><input type="password" name="password" required><p><button class="btn" type="submit">Create account</button></p><p class="error" id="signupErr"></p><p class="muted">The first account created on the site is automatically the admin account.</p></form></div></section>
+</main>
+<footer><div class="inner">
+<div><img src="/assets/logo.png" alt="Revolet Logistics"><p><b>REVOLET LOGISTICS</b><br>USA-based, delivering globally.</p></div>
+<div><p><b>Contact</b><br>1420 Commerce Street, Dallas, TX 75202<br><a href="mailto:support@revoletlogistics.sbs">support@revoletlogistics.sbs</a><br><a href="https://wa.me/12295087952">WhatsApp: +1 (229) 508-7952</a></p></div>
+<div><p><b>Links</b><br><a href="#/about">About</a> · <a href="#/coverage">Coverage</a> · <a href="#/faq">FAQ</a> · <a href="#/help">Help</a> · <a href="#/terms">Terms &amp; Privacy</a></p></div>
+</div></footer>
+<a class="wa-float" href="https://wa.me/12295087952?text=I%20need%20help%20with%20a%20shipment">💬 WhatsApp us</a>
+<button class="chat-float" id="chatBtn">💬 Live chat</button>
+<script src="/app.js"></script>
+</body></html>

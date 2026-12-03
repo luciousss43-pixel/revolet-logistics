@@ -1,0 +1,48 @@
+/* Revolet Logistics — burgundy and black ONLY. No gold, no other colours. */
+:root{--burgundy:#6b0f2a;--burgundy-2:#8a1538;--burgundy-3:#b3244c;--burgundy-soft:#e8799c;--burgundy-pale:#f6e6eb;--black:#16040a;--ink:#111;--white:#fff;--grey:#f4f4f4;--border:#e3d3d8}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+a{color:var(--burgundy)}img{max-width:100%}
+.topbar{background:var(--black);color:#fff;font-size:13px;padding:8px 16px;display:flex;gap:18px;flex-wrap:wrap;justify-content:center}
+.topbar a{color:#fff}
+header{position:sticky;top:0;background:#fff;border-bottom:3px solid var(--burgundy);z-index:20}
+.nav{max-width:1100px;margin:auto;display:flex;align-items:center;gap:14px;padding:10px 16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand img{height:52px;width:auto}
+.brand b{font-size:22px;letter-spacing:2px;color:var(--burgundy)}
+.brand small{display:block;font-size:11px;letter-spacing:4px;color:#000}
+nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav a{padding:8px 10px;text-decoration:none;color:var(--ink);border-radius:6px;font-weight:bold;font-size:14px}
+nav a:hover,nav a.active{background:var(--burgundy);color:#fff}
+main{max-width:1100px;margin:auto;padding:20px 16px 120px}
+section.page{display:none}section.page.active{display:block}
+h1{color:var(--burgundy);font-size:32px;margin:.3em 0}h2{color:var(--burgundy)}h3{color:var(--burgundy-2)}
+.btn{display:inline-block;background:var(--burgundy);color:#fff;border:0;padding:12px 20px;border-radius:8px;font-size:16px;cursor:pointer;text-decoration:none;font-weight:bold}
+.btn:hover{background:var(--burgundy-2)}.btn.secondary{background:var(--black)}
+.btn:disabled{opacity:.6;cursor:not-allowed}
+.card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:18px;margin:14px 0;box-shadow:0 2px 8px rgba(22,4,10,.06)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.hero{position:relative;border-radius:14px;overflow:hidden;background:var(--black);color:#fff;min-height:340px;display:flex;align-items:flex-end}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75}
+.hero .hero-text{position:relative;padding:28px;background:linear-gradient(transparent,rgba(22,4,10,.9))}
+.hero h1{color:#fff;margin:0}.hero p{color:#fff}
+.badge{display:inline-block;background:var(--burgundy);color:#fff;padding:4px 10px;border-radius:20px;font-size:13px;font-weight:bold}
+.dark{background:var(--black);color:#fff;border-radius:14px;padding:24px}
+.dark h2,.dark h3{color:var(--burgundy-soft)}
+label{display:block;font-weight:bold;margin:12px 0 4px}
+input,select,textarea{width:100%;padding:11px;border:1px solid #bbb;border-radius:8px;font-size:16px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--burgundy)}
+table{width:100%;border-collapse:collapse}td,th{padding:10px;border-bottom:1px solid var(--border);text-align:left}
+tr.total td{font-weight:bold;font-size:18px;color:var(--burgundy)}
+.quote-line{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border)}
+.product img{width:100%;border-radius:10px}.product .price{font-size:20px;font-weight:bold;color:var(--burgundy)}
+.steps{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.step{padding:8px 12px;border-radius:20px;background:var(--burgundy-pale);font-weight:bold}.step.on{background:var(--burgundy);color:#fff}
+.avatar{width:90px;height:90px;border-radius:50%;background:var(--burgundy);color:#fff;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:bold;margin:auto}
+.timeline{border-left:4px solid var(--burgundy);padding-left:16px;margin:16px 0}.timeline div{margin:10px 0}
+footer{background:var(--black);color:#fff;padding:28px 16px}
+footer .inner{max-width:1100px;margin:auto;display:flex;gap:24px;flex-wrap:wrap;align-items:flex-start}
+footer img{height:64px}footer a{color:#fff}
+.wa-float{position:fixed;left:16px;bottom:16px;background:var(--burgundy);color:#fff;padding:12px 16px;border-radius:30px;text-decoration:none;font-weight:bold;z-index:30;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.chat-float{position:fixed;left:16px;bottom:76px;background:var(--black);color:#fff;padding:12px 16px;border-radius:30px;border:2px solid var(--burgundy);cursor:pointer;font-weight:bold;z-index:30}
+.notice{background:var(--burgundy-pale);border:1px solid var(--burgundy-soft);padding:12px;border-radius:8px}
+.error{color:#8a1538;font-weight:bold}.muted{color:#555;font-size:14px}
+@media(max-width:640px){h1{font-size:26px}.brand b{font-size:18px}}
