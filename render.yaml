@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: revolet-logistics
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    disk:
+      name: revolet-data
+      mountPath: /opt/render/project/src/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_PATH
+        value: /opt/render/project/src/data/revolet.db
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: SMARTSUPP_KEY
+        sync: false
