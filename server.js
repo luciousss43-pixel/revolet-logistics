@@ -16,7 +16,9 @@ const bcrypt = require('bcryptjs');
 const { DatabaseSync } = require('node:sqlite');
 
 const PORT = process.env.PORT || 3000;
-const DB_PATH = process.env.DATABASE_PATH || path.join(__dirname, 'data', 'revolet.db');
+// On Vercel the filesystem is ephemeral: use /tmp so the app can start.
+// Bookings/users will NOT persist across restarts on Vercel.
+const DB_PATH = process.env.DATABASE_PATH || (process.env.VERCEL ? '/tmp/revolet.db' : path.join(__dirname, 'data', 'revolet.db'));
 fs.mkdirSync(path.dirname(DB_PATH), { recursive: true });
 const db = new DatabaseSync(DB_PATH);
 
@@ -286,4 +288,7 @@ app.post('/api/admin/bookings/:tracking/status', requireAdmin, (req, res) => {
 
 app.get('*', (req, res) => res.sendFile(path.join(__dirname, 'public', 'index.html')));
 
-app.listen(PORT, () => console.log(`Revolet Logistics live at http://localhost:${PORT} — DB: ${DB_PATH}`));
+module.exports = app;
+if (require.main === module) {
+  app.listen(PORT, () => console.log(`Revolet Logistics live at http://localhost:${PORT} — DB: ${DB_PATH}`));
+}

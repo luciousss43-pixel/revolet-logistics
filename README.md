@@ -36,7 +36,35 @@ npm start                   # → http://localhost:3000
 Then: sign up (that first account is admin), try the calculator, book a
 shipment, track it, add a shop item to the cart and check out.
 
-## Deploy it (recommended: Render — free tier)
+## Deploy it on Vercel — free Hobby, no card needed
+
+Vercel is now supported too (`api/index.js` + `vercel.json` are in this
+folder). No card is needed for the Hobby plan.
+
+**Warning: on Vercel the SQLite database lives in /tmp and does NOT
+persist.** Sign-ups, bookings and orders work, but they reset when Vercel
+restarts the serverless function. Use Vercel to get a live public link
+today; use Render (below) when you want bookings to be kept long-term.
+
+1. **Put the code on GitHub** (free account): create a new repository, upload
+   this whole folder (do **not** upload `.env` or `data/` — they are ignored).
+   Include the new files `api/index.js` and `vercel.json`.
+2. **Create a Vercel account** at https://vercel.com (free Hobby) — sign in
+   with GitHub.
+3. **Add New → Project → Import** your repo. Framework preset: Other.
+   Build Command: leave empty / `npm install`. Output: leave default.
+4. **Environment variables** (Vercel → your project → Settings →
+   Environment Variables):
+   - `SESSION_SECRET` — paste a long random string.
+   - `SMARTSUPP_KEY` — paste your Smartsupp key here. If you leave it empty, no live-chat script loads. Never put the key in the code.
+5. **Deploy.** Vercel gives you a temporary address like
+   `https://revolet-logistics.vercel.app`. Open it and test: sign up (first
+   account = admin), calculator (cheapest quote $427.50), booking, tracking.
+6. **Point your domain at it later:** Vercel → Settings → Domains → add
+   `revoletlogistics.sbs`, copy the DNS records Vercel shows, add them in
+   Spaceship → Nameservers & DNS.
+
+## Deploy it on Render — free tier (keeps bookings)
 
 Render is recommended because this app needs a small server and a database
 file that survives restarts. Vercel's free tier is for serverless/static
